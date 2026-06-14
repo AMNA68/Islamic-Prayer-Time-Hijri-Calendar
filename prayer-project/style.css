@@ -1,0 +1,103 @@
+body.dark-mode {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #16213e;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+body.dark-mode .table {
+  color: #e0e0e0;
+}
+
+body.dark-mode .table-bordered td,
+body.dark-mode .table-bordered th {
+  border-color: #444;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background-color: #0f3460;
+  color: #e0e0e0;
+  border-color: #555;
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #aaa;
+}
+
+body.dark-mode .text-muted {
+  color: #aaa !important;
+}
+
+body.dark-mode .navbar.bg-success {
+  background-color: #145214 !important;
+}
+
+body.dark-mode .bg-success.text-white {
+  background-color: #145214 !important;
+}
+
+body.dark-mode .table-success th {
+  background-color: #145214;
+  color: white;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+  font-size: 1.1rem;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  transition: box-shadow 0.2s;
+}
+
+footer {
+  margin-top: 20px;
+}
+
+.card h3 {
+  font-size: 2rem;
+}
+
+tbody tr:hover {
+  background-color: #f0fff0;
+}
+
+body.dark-mode tbody tr:hover {
+  background-color: #0f3460;
+}
+
+.invalid-msg {
+  font-size: 0.85rem;
+}
+
+#edit-section {
+  border-width: 2px !important;
+}
+
+.spinner-border {
+  width: 2rem;
+  height: 2rem;
+}
+
+.hijri-box {
+  background-color: #f8f9fa;
+  border-left: 4px solid #198754;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+body.dark-mode .hijri-box {
+  background-color: #0f3460;
+  border-left-color: #4ade80;
+  color: #e0e0e0;
+}

@@ -1,0 +1,70 @@
+{
+  "prayers": [
+    {
+      "id": 1,
+      "city": "Karachi",
+      "fajr": "04:30",
+      "sunrise": "05:52",
+      "dhuhr": "12:10",
+      "asr": "15:40",
+      "maghrib": "18:28",
+      "isha": "19:48",
+      "date": "2025-06-13"
+    },
+    {
+      "id": 2,
+      "city": "Lahore",
+      "fajr": "04:05",
+      "sunrise": "05:25",
+      "dhuhr": "12:00",
+      "asr": "15:30",
+      "maghrib": "18:35",
+      "isha": "19:55",
+      "date": "2025-06-13"
+    },
+    {
+      "id": 3,
+      "city": "Islamabad",
+      "fajr": "04:00",
+      "sunrise": "05:20",
+      "dhuhr": "11:55",
+      "asr": "15:25",
+      "maghrib": "18:32",
+      "isha": "19:52",
+      "date": "2025-06-13"
+    },
+    {
+      "id": 4,
+      "city": "Peshawar",
+      "fajr": "03:58",
+      "sunrise": "05:18",
+      "dhuhr": "11:52",
+      "asr": "15:22",
+      "maghrib": "18:30",
+      "isha": "19:50",
+      "date": "2025-06-13"
+    },
+    {
+      "id": 5,
+      "city": "Quetta",
+      "fajr": "04:15",
+      "sunrise": "05:38",
+      "dhuhr": "12:05",
+      "asr": "15:35",
+      "maghrib": "18:52",
+      "isha": "20:12",
+      "date": "2025-06-13"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": 1,
+      "name": "Ali Hassan",
+      "email": "ali@example.com",
+      "city": "Karachi",
+      "subject": "Great App",
+      "message": "Very helpful for daily prayer times.",
+      "date": "2025-06-10"
+    }
+  ]
+}
